@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Mahfuz Faraizi | YouTube Growth & Channel Management">
+<title>Mahfuz Faraizi | YouTube Growth & Channel Management</title>
+<style>
+:root{--gold:#c89a16;--gold2:#e5b323;--ink:#111;--muted:#686868;--line:#eeeae1;--soft:#fbfaf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}.container{width:min(1180px,92%);margin:auto}
+header{height:82px;background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #f3f0e9}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.65px;font-size:15px;white-space:nowrap}
+.brandlogo{width:38px;height:38px;object-fit:contain;display:block}.brand .mark{width:35px;height:35px;border:1px solid #ddd2b3;display:grid;place-items:center;transform:rotate(45deg);font-size:17px;color:var(--gold);font-weight:900}
+.brand .mark span{transform:rotate(-45deg)}
+.brand b{color:#9d7410}
+.navright{display:flex;align-items:center;gap:20px}.navlinks{display:flex;gap:23px;font-size:12px;color:#454545}
+.navlinks a:hover,.footerlinks a:hover{color:var(--gold)}
+.avatar{width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);padding:2px;object-fit:cover}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;border-radius:30px;font-size:12px;font-weight:750;letter-spacing:.1px;border:1px solid #111;transition:.2s}
+.btn.gold{background:linear-gradient(135deg,#e7bd38,#c38e00);border-color:#d4a315;color:#17130a;box-shadow:0 6px 15px #c89a1629}
+.btn.gold:hover{transform:translateY(-2px);box-shadow:0 9px 20px #c89a1640}.btn.outline{background:#fff}.menu{display:none;border:0;background:none;font-size:24px}
+.hero{padding:72px 0 54px}.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:34px;align-items:center}
+.eyebrow{font-size:13px;display:flex;align-items:center;gap:12px;margin-bottom:17px}.eyebrow:before{content:"";height:2px;width:30px;background:var(--gold)}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.08;letter-spacing:-1.7px;margin:0 0 16px;font-weight:850}
+.youtube{color:#e62117;font-size:.8em;vertical-align:3px;margin-right:5px}.goldtext{color:#9e7411}
+.hero-copy{font-size:14px;color:#555;max-width:480px;margin:0 0 23px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.visual img{width:100%;height:210px;object-fit:cover;object-position:center;border-radius:5px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;margin-top:10px}
+.stat strong{display:block;color:#9d7410;font-size:clamp(20px,2.4vw,27px);line-height:1.2}
+.stat span{font-size:10px;font-weight:750}.stat small{display:block;color:#777;font-size:9px;text-transform:uppercase}
+.note{text-align:center;font-size:9px;color:#aaa;margin-top:10px}
+.intro{padding:42px 0 64px}.intro-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:48px}
+.kicker{font-size:12px;color:#8b6918;font-weight:750}.intro h2{font-size:clamp(25px,3vw,34px);line-height:1.18;margin:4px 0 12px;letter-spacing:-.8px}
+.intro p{font-size:13px;color:#555;margin:0 0 16px}.principles{display:grid;gap:13px;margin-top:18px}
+.principle{display:grid;grid-template-columns:82px 1fr;gap:12px;font-size:12px;color:#555}
+.principle b{font-size:11px;color:#8b6918;letter-spacing:.4px}
+.explore-title{font-size:12px;color:#8b6918;font-weight:800;letter-spacing:1px;margin-bottom:10px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{border:1px solid #f0eee8;border-radius:15px;padding:16px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:82px;box-shadow:0 5px 18px #0000000a;transition:.2s;background:#fff}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 22px #00000012}
+.card strong{font-size:12px;display:block;margin-bottom:2px}.card small{display:block;font-size:10px;color:#777;line-height:1.35;max-width:150px}
+.arrow{height:27px;width:27px;border:1px solid #d7b85f;border-radius:50%;display:grid;place-items:center;color:#9d7410;flex:none;font-size:15px}
+.banner{background:#111;color:#fff;border-radius:16px;padding:25px 34px;margin:0 auto 46px;display:flex;align-items:center;justify-content:space-between;gap:25px;position:relative;overflow:hidden}
+.banner:before{content:"";position:absolute;left:-22px;top:-25px;width:42px;height:150px;border-left:7px solid #d4a21c;border-right:7px solid #d4a21c;transform:skew(-22deg)}
+.banner:after{content:"";position:absolute;right:-15px;bottom:-37px;width:42px;height:100px;background:#c9950c;transform:rotate(45deg)}
+.banner h2{font-size:20px;margin:0 0 3px}.banner p{font-size:12px;color:#ccc;margin:0}.banner-copy{padding-left:42px}.banner-action{border-left:1px solid #a9872c;padding-left:25px;z-index:1}
+footer{border-top:1px solid #eee;padding:32px 0 20px}.footergrid{display:grid;grid-template-columns:1.05fr 1.5fr auto;gap:25px;align-items:start}
+.footerbrand p{font-size:11px;color:#777;max-width:180px;margin:8px 0}.email{font-size:11px;color:#8b6918;font-weight:750}
+.footerlinks{display:grid;grid-template-columns:repeat(4,auto);gap:12px 22px;font-size:11px;color:#555}
+.social{display:flex;gap:8px}.social a{height:32px;width:32px;border-radius:50%;background:#111;color:#e4b52b;display:grid;place-items:center;font-size:11px;font-weight:800}
+.copyright{border-top:1px solid #eee;margin-top:26px;padding-top:13px;font-size:10px;color:#888}
+section[id]{scroll-margin-top:90px}
+@media(max-width:760px){
+ header{height:70px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;padding:20px 5%;box-shadow:0 8px 16px #00000010;flex-direction:column;gap:16px}.navlinks.show{display:flex}
+ .menu{display:block}.navright{gap:12px}.avatar{width:42px;height:42px}.navright>.btn{padding:11px 15px;font-size:11px}
+ .hero{padding:50px 0 35px}.hero-grid{grid-template-columns:1fr;gap:25px}.visual img{height:185px}
+ .intro{padding:34px 0 45px}.intro-grid{grid-template-columns:1fr;gap:32px}.cards{gap:9px}.card{padding:13px 11px;min-height:78px}.card strong{font-size:11px}.card small{font-size:9px}
+ .banner{padding:22px 20px;gap:12px}.banner-copy{padding-left:20px}.banner h2{font-size:18px}.banner p{max-width:230px}.banner-action{padding-left:14px}.banner .btn{padding:12px 15px;font-size:10px}
+ .footergrid{grid-template-columns:1fr 1fr;gap:22px}.footerlinks{grid-template-columns:repeat(3,auto);gap:11px 15px}.social{grid-column:1/-1}
+}
+@media(max-width:390px){.brand{font-size:12px;gap:7px}.brandlogo{width:38px;height:38px;object-fit:contain;display:block}.brandlogo{width:32px;height:32px}.brand .mark{width:29px;height:29px}.avatar{display:none}.cards{grid-template-columns:1fr 1fr}.banner{align-items:flex-start;flex-direction:column}.banner-action{border:0;padding-left:20px}.footergrid{grid-template-columns:1fr}.footerlinks{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home"><img class="brandlogo" src="assets/mahfuz-faraizi-logo.jpg" alt="Mahfuz Faraizi logo"><span>MAHFUZ <b>FARAIZI</b></span></a>
+<div class="navright">
+<button class="menu" aria-label="Toggle menu" onclick="document.querySelector('.navlinks').classList.toggle('show')">☰</button>
+<nav class="navlinks"><a href="#services">Services</a><a href="#work">Sample Work</a><a href="#process">Process</a><a href="#about">About</a></nav>
+<img class="avatar" src="assets/mahfuz-faraizi-photo.jpg" alt="Mahfuz Faraizi profile photo">
+<a class="btn gold" href="#contact">Get in Touch <span>→</span></a>
+</div></div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+<div><div class="eyebrow">YouTube Growth &amp; Channel Management</div>
+<h1>Grow Your<br><span class="youtube">▶</span>YouTube <span class="goldtext">Channel</span></h1>
+<p class="hero-copy">For creators and bloggers who publish consistently but aren't growing yet. Get more views, gain subscribers and grow your audience.</p>
+<div class="hero-actions"><a class="btn gold" href="#contact">Let’s Grow Together <span>→</span></a><a class="btn outline" href="#review">Free Channel Review</a></div></div>
+<div class="visual"><img src="assets/analytics-reference.jpg" alt="YouTube channel analytics dashboard on a laptop">
+<div class="stats"><div class="stat"><strong>312.9K</strong><span>Views</span><small>Last 28 days</small></div><div class="stat"><strong>24.9K hrs</strong><span>Watch Time</span><small>Real audience</small></div><div class="stat"><strong>20.0K</strong><span>Subscribers</span><small>Steady growth</small></div></div>
+<div class="note">Illustrative example of channel growth, not a client result.</div></div>
+</div></section>
+<section class="intro" id="about"><div class="container intro-grid">
+<div><div class="kicker">Hello, I’m Mahfuz Faraizi</div><h2>A clear system for growth —<br><span class="goldtext">not guesswork.</span></h2>
+<p>Every channel I work on starts with an honest audit. Then we fix the three things that decide growth:</p>
+<div class="principles"><div class="principle"><b>CLICKS</b><span>Thumbnails and titles that earn the click</span></div><div class="principle"><b>RETENTION</b><span>Hooks that hold viewers past 30 seconds</span></div><div class="principle"><b>CONSISTENCY</b><span>A schedule your audience can rely on</span></div></div></div>
+<div><div class="explore-title">EXPLORE</div><div class="cards">
+<a class="card" href="#services"><span><strong>Services</strong><small>Growth strategy, channel management &amp; thumbnails</small></span><span class="arrow">›</span></a>
+<a class="card" href="#work"><span><strong>Sample Work</strong><small>Thumbnail design samples</small></span><span class="arrow">›</span></a>
+<a class="card" href="#case-studies"><span><strong>Case Studies</strong><small>What the biggest channels teach us</small></span><span class="arrow">›</span></a>
+<a class="card" href="#process"><span><strong>Process</strong><small>How working together works, step by step</small></span><span class="arrow">›</span></a>
+<a class="card" href="#pricing"><span><strong>Pricing</strong><small>Packages tailored to your channel</small></span><span class="arrow">›</span></a>
+<a class="card" href="#review"><span><strong>Free Review</strong><small>An honest look at your channel, free</small></span><span class="arrow">›</span></a>
+<a class="card" href="#faq"><span><strong>FAQ</strong><small>Questions, answered clearly</small></span><span class="arrow">›</span></a>
+<a class="card" href="#about"><span><strong>About</strong><small>Who I am and how I help creators grow</small></span><span class="arrow">›</span></a>
+</div></div></div></section>
+<section id="services" style="padding:20px 0 65px"><div class="container"><div class="kicker">SERVICES</div><h2>YouTube channel support</h2><div class="cards">
+<div class="card"><span><strong>Channel Growth Strategy</strong><small>Channel audit, audience direction and content planning.</small></span></div>
+<div class="card"><span><strong>Channel Management</strong><small>Publishing workflow, channel organization and consistency.</small></span></div>
+<div class="card"><span><strong>Video SEO</strong><small>Titles, descriptions and metadata optimization.</small></span></div>
+<div class="card"><span><strong>Thumbnail Direction</strong><small>Clear visual concepts designed to earn attention.</small></span></div>
+</div></div></section>
+<section id="work" style="padding:10px 0 55px"><div class="container"><div class="kicker">SAMPLE WORK</div><h2>Work in progress</h2><p class="hero-copy">This section will show selected thumbnail and channel optimization samples as your portfolio develops.</p></div></section>
+<section id="case-studies" style="padding:10px 0 55px"><div class="container"><div class="kicker">CASE STUDIES</div><h2>Learning from channel performance</h2><p class="hero-copy">Detailed case studies can be added here when verified project data and client permission are available.</p></div></section>
+<section id="process" style="padding:10px 0 55px"><div class="container"><div class="kicker">PROCESS</div><h2>How we work</h2><div class="cards"><div class="card"><span><strong>01. Understand</strong><small>Discuss your channel, audience and goals.</small></span></div><div class="card"><span><strong>02. Plan</strong><small>Set priorities and a practical growth plan.</small></span></div><div class="card"><span><strong>03. Improve</strong><small>Apply the plan and review progress together.</small></span></div></div></div></section>
+<section id="pricing" style="padding:10px 0 55px"><div class="container"><div class="kicker">PRICING</div><h2>Packages built around your needs</h2><p class="hero-copy">Pricing will be discussed after understanding your channel size, workload and goals. No invented package rates.</p></div></section>
+<section id="review" style="padding:10px 0 55px"><div class="container"><div class="kicker">FREE CHANNEL REVIEW</div><h2>Start with an honest review</h2><p class="hero-copy">Share your YouTube channel link and the main challenge you are facing. I’ll review the information and discuss possible next steps.</p></div></section>
+<section id="faq" style="padding:10px 0 55px"><div class="container"><div class="kicker">FAQ</div><h2>Frequently asked questions</h2><div class="cards"><div class="card"><span><strong>Who do you work with?</strong><small>Creators, bloggers and businesses building a YouTube presence.</small></span></div><div class="card"><span><strong>Can you guarantee views?</strong><small>No. Growth depends on content, audience response and consistency. No results are guaranteed.</small></span></div></div></div></section>
+<div class="container" id="contact"><div class="banner"><div class="banner-copy"><h2>Let’s Grow Together</h2><p>Have a project in mind? Let’s discuss how I can help you.</p></div><div class="banner-action"><a class="btn gold" href="mailto:mahfuzfaraizi@gmail.com?subject=YouTube%20Channel%20Inquiry">Contact Me <span>→</span></a></div></div></div>
+</main>
+<footer><div class="container"><div class="footergrid">
+<div class="footerbrand"><a class="brand" href="#home"><img class="brandlogo" src="assets/mahfuz-faraizi-logo.jpg" alt="Mahfuz Faraizi logo"><span>MAHFUZ <b>FARAIZI</b></span></a><p>YouTube Growth &amp; Channel Management</p><a class="email" href="mailto:mahfuzfaraizi@gmail.com">mahfuzfaraizi@gmail.com</a></div>
+<nav class="footerlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#work">Sample Work</a><a href="#case-studies">Case Studies</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#review">Free Review</a><a href="#faq">FAQ</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="LinkedIn">in</a></div>
+</div><div class="copyright">© 2026 Mahfuz Faraizi. All rights reserved.</div></div></footer>
+</body></html>
